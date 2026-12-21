@@ -29,8 +29,8 @@
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andreozzi&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreozzi&layout=compact&langs_count=7&theme=radical"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andreozzi&show_icons=true&theme=radical&cache_seconds=86400" alt="Estatísticas do GitHub"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreozzi&layout=compact&langs_count=7&theme=radical&cache_seconds=86400" alt="Linguagens mais usadas"/>
 </div>
 
 ---
